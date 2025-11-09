@@ -1,0 +1,66 @@
+{
+  "common": {
+    "companyName": "Code Libya"
+  },
+  "hero": {
+    "title": "Code Libya",
+    "subtitle": "Transform Your Vision Into Digital Reality",
+    "description": "Professional website creation services that bring your business to life online. Modern designs, responsive layouts, and cutting-edge technology to elevate your brand.",
+    "cta": "Start Your Project Today"
+  },
+  "services": {
+    "title": "Our Services",
+    "customDesign": {
+      "title": "Custom Website Design",
+      "description": "Unique, brand-focused designs that capture your business identity and engage your audience effectively.",
+      "features": ["Responsive Design", "Modern UI/UX", "SEO Optimized", "Fast Loading"]
+    },
+    "webDevelopment": {
+      "title": "Web Development",
+      "description": "Robust, scalable web applications built with the latest technologies and best practices.",
+      "features": ["Clean Code", "Cross-browser Compatible", "Mobile First", "Security Focused"]
+    },
+    "ecommerce": {
+      "title": "E-commerce Solutions",
+      "description": "Complete online store solutions with payment integration and inventory management.",
+      "features": ["Payment Gateway", "Inventory System", "Order Management", "Customer Portal"]
+    }
+  },
+  "portfolio": {
+    "title": "Our Work",
+    "corporate": {
+      "title": "Corporate Website",
+      "description": "Professional business website with modern design and responsive layout.",
+      "tags": ["Responsive", "Corporate", "Modern"]
+    },
+    "creative": {
+      "title": "Creative Portfolio",
+      "description": "Artistic portfolio website showcasing creative work with stunning visuals.",
+      "tags": ["Portfolio", "Creative", "Visual"]
+    },
+    "ecommerce": {
+      "title": "E-commerce Platform",
+      "description": "Full-featured online store with shopping cart and payment integration.",
+      "tags": ["E-commerce", "Shopping", "Payment"]
+    }
+  },
+  "stats": {
+    "projectsCompleted": "Projects Completed",
+    "clientSatisfaction": "Client Satisfaction %",
+    "businessPartners": "Business Partners",
+    "supportHours": "Support Hours"
+  },
+  "contact": {
+    "title": "Ready to Start Your Project?",
+    "description": "Let's work together to create something amazing. Contact us today for a free consultation and quote.",
+    "phone": "+218 92-0385234",
+    "email": "info@codelibya.com",
+    "location": "Tripoli, Libya",
+    "cta": "Get Free Quote"
+  },
+  "metadata": {
+    "title": "Code Libya - Professional Website Creation Services",
+    "description": "Professional website creation services that bring your business to life online. Modern designs, responsive layouts, and cutting-edge technology."
+  }
+}
+
